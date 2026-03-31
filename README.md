@@ -12,7 +12,7 @@ Tecnologias Utilizadas:
 ▪ Testes unitários com JUnit e Mockito. 
 
 
-======================
+
 Bank System (minimal)
 ======================
 This project implements:
