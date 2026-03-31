@@ -1,8 +1,8 @@
 API de Transferencia-entre-contas
 
 Desafios Técnicos:
-- Implementar o processamento concorrente, garanƟndo que múltiplas transações sejam realizadas sem inconsistências no saldo.
- - Aplicar controle de transações com bloqueio pessimista ou otimista.
+- Implementar o processamento concorrente, garantindo que múltiplas transações sejam realizadas sem inconsistências no saldo.
+- Aplicar controle de transações com bloqueio pessimista ou otimista.
 
 Tecnologias Utilizadas:
 ▪ Java 8.
